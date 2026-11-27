@@ -1,0 +1,25 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-manifest.json",
+  "name": "soyyos-mcp-venues",
+  "version": "0.1.0",
+  "description": "Official SoYYoS MCP server for public venue schedules, festival events and Discover creators.",
+  "license": "MIT",
+  "auth": {
+    "provider": "https://auth.croket.tech",
+    "requiredScopes": ["sys:venues:read", "sys:discover:read"]
+  },
+  "tools": [
+    {
+      "name": "list_venue_events",
+      "description": "List public festivals and venue events supporting SoYYoS interactive maps and Momentos Temazo."
+    },
+    {
+      "name": "get_venue_schedule",
+      "description": "Retrieve public stage schedules and sectors for a given VenueEventId."
+    },
+    {
+      "name": "list_discover_creators",
+      "description": "Search verified artists, musicians, SFX designers and indie game developers in SoYYoS Discover."
+    }
+  ]
+}

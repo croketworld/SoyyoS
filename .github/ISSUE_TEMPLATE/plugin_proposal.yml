@@ -1,0 +1,24 @@
+name: Proponer Plugin / Integración / Servidor MCP
+description: Propón un conector hacia una app de terceros o un servidor MCP para SoYYoS
+labels: ["plugin", "ecosystem"]
+body:
+  - type: input
+    id: target_app
+    attributes:
+      label: Aplicación o servicio de terceros
+      placeholder: "Ej. Google Calendar, Eventbrite, Home Assistant..."
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Licencia SPDX propuesta
+      placeholder: "MIT / Apache-2.0"
+    validations:
+      required: true
+  - type: textarea
+    id: scopes
+    attributes:
+      label: Capacidades y scopes mínimos necesarios
+    validations:
+      required: true

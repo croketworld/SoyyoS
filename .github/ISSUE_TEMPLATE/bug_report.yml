@@ -1,0 +1,21 @@
+name: Reportar un error (Bug)
+description: Informa de un problema en la app, web o integración de SoYYoS
+labels: ["bug", "triage"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Componente afectado
+      options:
+        - App Móvil (.NET MAUI Android)
+        - Web (soyyos.net / app.soyyos.net)
+        - Recintos / Eventos (venues.soyyos.net)
+        - Plugin / Integración / MCP
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción y pasos para reproducir
+    validations:
+      required: true

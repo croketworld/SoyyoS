@@ -1,0 +1,16 @@
+name: Proponer funcionalidad (Feature / RFC)
+description: Sugiere una mejora o nueva capacidad para SoYYoS
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué necesidad resuelve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta detallada
+    validations:
+      required: true
